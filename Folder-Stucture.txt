@@ -1,0 +1,28 @@
+your-project/
+│
+├── public/                 
+│   └── favicon.ico         
+│
+├── src/
+│   ├── assets/             
+│   │   └── images/         
+│   │       └── background.jpg
+│   ├── components/         
+│   │   ├── Header.jsx      
+│   │   ├── HeroSection.jsx 
+│   │   ├── Features.jsx    
+│   │   ├── Testimonials.jsx
+│   │   ├── Footer.jsx      
+│   │   └── ...             
+│   ├── pages/              
+│   │   └── Home.jsx        
+│   ├── App.jsx             
+│   ├── index.css           
+│   ├── main.jsx            
+│   └── utils/              
+│
+├── tailwind.config.js      
+├── postcss.config.js       
+├── package.json            
+├── vite.config.js          
+└── README.md               

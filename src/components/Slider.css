@@ -1,0 +1,56 @@
+.logos {
+  overflow: hidden;
+  background: var(--orange-color);
+  white-space: nowrap;
+  width: 100%;
+}
+
+.dot {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.bg-white {
+  background-color: white;
+}
+.bg-gray-500 {
+  background-color: #6b7280; /* Tailwind gray-500 */
+}
+
+
+.logo-slide {
+  padding: 10px 0px;
+  display: inline-block;
+  animation: 20s slide infinite linear;
+}
+.navlogo {
+  color: var(--orange-color);
+  font-size: 5rem;
+  font-weight: 700;
+  font-family: "Oswald", sans-serif;
+}
+.logo-slide span {
+  margin: 0 00px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.home-testimonial-item:hover .imgwrap {
+  display: none !important;
+}
+.home-testimonial-item:hover .card-testimonial {
+  display: inline-block;
+}
+.card-testimonial {
+  cursor: pointer;
+}
+.video-tabs_menu i,
+.video-tabs_menu div {
+  color: black;
+  font-weight: 800;
+}
