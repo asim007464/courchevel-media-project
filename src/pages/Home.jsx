@@ -20,6 +20,7 @@ import VideoPopup from "../components/VideoPopup";
 import Portfolioright from "../components/Portfolioright";
 import Sliderasim from "../components/Sliderasim";
 import Marqueeslider from "../components/marqueeslider";
+import { Link } from "react-router-dom";
 
 const Home = () => {
   useEffect(() => {
